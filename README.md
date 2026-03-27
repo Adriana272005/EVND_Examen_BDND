@@ -2,10 +2,6 @@
   <img src="Logotipo.png" alt="Logotipo de la Boutique" width="200"/>
 </div>
 
-# Examen EVND_BDND: Sistema de Gestión para Boutique [Tu Nombre Aquí]
-... (el resto de tu texto)
-
-
 # DOCUMENTACIÓN
 
 # Integrantes del Equipo
