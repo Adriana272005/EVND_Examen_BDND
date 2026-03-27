@@ -22,5 +22,5 @@ Este repositorio contiene el desarrollo integral de una base de datos relacional
 | Citlalli Gutierrez Ortega| Diseñador BD | [@angelica-go](https://github.com/angelica-go) |
 | Adriana Rosales Gayosso | Documentación | [@adriana272005](https://github.com/adriana272005) |
 | Ilse Guasalupe Saavedra Villa| Diseñador BD  | [@guadalupesaavedra](https://github.com/usuario) |
-| Liliana Rosales Gomez | Documentación | [@liliana-ro](https://github.com/liliana-ro) |
+| Liliana Rosales Gomez | Documentación | [@lilianarog](https://github.com/lilianarog) |
 
