@@ -14,7 +14,9 @@ Este repositorio contiene el desarrollo integral de una base de datos relacional
 
 | Nombre del Integrante | Rol en el Proyecto | Perfil de GitHub |
 | :--- | :--- | :--- |
-| Adriana | Líder de Proyecto | [@Adriana272005](https://github.com/Adriana272005) |
-| Nombre del Compañero | Diseñador BD | [@usuario](https://github.com/usuario) |
-| Nombre del Compañero | Documentación | [@usuario](https://github.com/usuario) |
+| Samantha Salazar Fernandez | Líder de Proyecto | [@samantha-15](https://github.com/samantha-15) |
+| Citlalli Gutierrez Ortega| Diseñador BD | [@angelica-go](https://github.com/angelica-go) |
+| Adriana Rosales Gayosso | Documentación | [@adriana272005](https://github.com/adriana272005) |
+| Ilse Guasalupe Saavedra Villa| Diseñador BD  | [@guadalupesaavedra](https://github.com/usuario) |
+| Liliana Rosales Gomez | Documentación | [@liliana-ro](https://github.com/liliana-ro) |
 
