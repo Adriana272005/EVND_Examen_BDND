@@ -62,7 +62,7 @@ Se generaron 500 compras de la categoría **Ropa para hombre** mediante el proce
 ### Paso 2: Evidencia
 Se verificó que los registros fueron creados correctamente en la base de datos.
 
-![Ropa para hombre](Test/images/Test_5.png)
+![Ropa para hombre](images/Test_5.png)
 
 ---
 
@@ -74,7 +74,7 @@ Se generaron 10,000 compras en general para simular un volumen alto de transacci
 ### Paso 2: Evidencia
 Se comprobó la correcta inserción de los registros.
 
-![Test 06](Test/images/Test_6.png)
+![Test 06](images/Test_6.png)
 
 ---
 
@@ -99,7 +99,7 @@ Generar una vista que muestre:
 
 ### Evidencia
 
-![Vista](Test/images/Test_7.png)
+![Vista](images/Test_7.png)
 
 ---
 
@@ -110,7 +110,7 @@ Dado el **ID de un carrito**, mostrar el orden de selección de productos en fun
 
 ### Evidencia
 
-![Test 08](Test/images/Test_8.png)
+![Test 08](images/Test_8.png)
 
 ---
 
@@ -125,7 +125,7 @@ Generar una consulta que calcule:
 
 ### Evidencia
 
-![Test 09](Test/images/Test_9.png)
+![Test 09](images/Test_9.png)
 
 ---
 
@@ -136,6 +136,6 @@ Generar una visualización que muestre los pagos por origen.
 
 ### Evidencia
 
-![Test 10](Test/images/Test_10.png)
+![Test 10](images/Test_10.jpeg)
 
 ---
